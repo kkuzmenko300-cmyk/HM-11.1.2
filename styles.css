@@ -1,0 +1,16 @@
+:root{
+  --bg:#f7fbfd;
+  --card:#dff3fb;
+  --accent:#e6f7fb;
+}
+*{box-sizing:border-box}
+body{font-family:Georgia, 'Times New Roman', serif;background:var(--bg);margin:0;padding:40px}
+.wrap{max-width:1100px;margin:0 auto}
+h1{text-align:center;color:#333;margin-bottom:28px}
+.cards{display:flex;gap:28px;justify-content:center}
+.card{background:var(--card);border-radius:18px;padding:18px;width:260px;text-align:center;box-shadow:0 2px 0 rgba(0,0,0,0.08);border:1px solid rgba(0,0,0,0.08)}
+.card img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+.card figcaption{margin-top:14px;font-weight:bold;font-size:20px}
+.note{text-align:center;margin-top:18px;color:#666}
+
+@media(max-width:700px){.cards{flex-direction:column;align-items:center}.card{width:86%}}
